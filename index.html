@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#F5EFE6">
-<title>Design de Sobrancelhas do Zero — Curso da Danielle Palmeira</title>
-<meta name="description" content="Aprenda design de sobrancelhas do zero, pelo celular, e comece a atender em casa em até 30 dias. Curso da Danielle Palmeira, +500 alunas formadas. R$ 89,90 com 7 dias de garantia.">
+<meta name="theme-color" content="#000000">
+<title>Black Friday: Design de Sobrancelhas do Zero — Curso da Danielle Palmeira</title>
+<meta name="description" content="Aprenda design de sobrancelhas do zero, pelo celular, e comece a atender em casa em até 30 dias. Curso da Danielle Palmeira, +500 alunas formadas. Black Friday: de R$ 89,90 por R$ 49,90 com o cupom BLACKDANI. 7 dias de garantia.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Tenha o seu próprio dinheiro, feito com as suas mãos">
+<meta property="og:title" content="Black Friday da Dani: curso de sobrancelhas por R$ 49,90">
 <meta property="og:description" content="Curso online de design de sobrancelhas para iniciantes com a Danielle Palmeira. +500 alunas formadas.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B1810'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-style='italic' fill='%23D4B896' text-anchor='middle'%3EDP%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
@@ -39,6 +39,11 @@ fbq('track', 'PageView');
   --cta: #A0582B;
   --cta-hover: #874820;
   --dark-text: #E9DFD2;
+  /* Black Friday */
+  --night: #120C09;
+  --gold: #E6B85C;
+  --gold-hi: #F4D38E;
+  --gold-deep: #B98532;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -75,10 +80,10 @@ h2 { font-size: clamp(31px, 8.4vw, 46px); line-height: 1.07; margin-bottom: 18px
 .lead { font-size: 18px; }
 p + p { margin-top: 14px; }
 
-.dark { background: var(--ink); color: var(--dark-text); }
-.dark h2, .dark strong { color: var(--paper); }
-.dark h2 em { color: var(--sand); }
-.dark .kicker { color: var(--sand); }
+.dark { background: var(--night); color: var(--dark-text); }
+.dark h1, .dark h2, .dark strong { color: var(--paper); }
+.dark h1 em, .dark h2 em { color: var(--gold); }
+.dark .kicker { color: var(--gold); }
 
 /* ---------- Botões ---------- */
 .btn {
@@ -89,19 +94,19 @@ p + p { margin-top: 14px; }
   width: 100%;
   min-height: 64px;
   padding: 16px 22px;
-  background: var(--cta);
-  color: #fff;
+  background: linear-gradient(180deg, var(--gold-hi) 0%, var(--gold) 55%, var(--gold-deep) 100%);
+  color: var(--night);
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 750;
   letter-spacing: 0.01em;
   text-decoration: none;
   text-align: center;
   border-radius: 16px;
-  box-shadow: 0 12px 26px -10px rgba(160, 88, 43, 0.75), inset 0 -3px 0 rgba(0, 0, 0, 0.16);
-  transition: background .2s ease, transform .12s ease;
+  box-shadow: 0 12px 26px -10px rgba(185, 133, 50, 0.85), inset 0 -3px 0 rgba(0, 0, 0, 0.18);
+  transition: filter .2s ease, transform .12s ease;
   -webkit-tap-highlight-color: transparent;
 }
-.btn:hover { background: var(--cta-hover); }
+.btn:hover { filter: brightness(1.06); }
 .btn:active { transform: translateY(2px); }
 .btn .icon { width: 22px; height: 22px; }
 
@@ -115,13 +120,59 @@ p + p { margin-top: 14px; }
 .trust li { display: inline-flex; align-items: center; gap: 5px; }
 .trust .icon { width: 16px; height: 16px; color: var(--terra); }
 .dark .trust { color: rgba(233, 223, 210, 0.7); }
-.dark .trust .icon { color: var(--sand); }
+.dark .trust .icon { color: var(--gold); }
+
+/* ---------- Black Friday ---------- */
+.bf-bar {
+  position: relative; z-index: 2;
+  padding: 10px 16px;
+  background: #000;
+  color: var(--paper);
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid rgba(230, 184, 92, 0.35);
+}
+.bf-bar b { color: var(--gold); font-weight: 800; letter-spacing: 0.12em; }
+.bf-bar code { font: inherit; font-weight: 800; color: var(--night); background: var(--gold); padding: 2px 8px; border-radius: 6px; letter-spacing: 0.06em; white-space: nowrap; }
+
+.off { display: inline-block; padding: 3px 9px; border-radius: 8px; background: var(--gold); color: var(--night); font-size: 0.82em; font-weight: 800; letter-spacing: 0.02em; }
+
+.coupon {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin-top: 16px; padding: 12px 12px 12px 16px;
+  border: 2px dashed var(--gold); border-radius: 16px;
+  background: rgba(230, 184, 92, 0.08);
+  text-align: left;
+}
+.coupon small { display: block; font-size: 12.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(233, 223, 210, 0.75); }
+.coupon .code { display: block; margin-top: 2px; font-size: 22px; font-weight: 800; letter-spacing: 0.14em; color: var(--gold); line-height: 1.2; }
+.coupon .ok { display: block; margin-top: 2px; font-size: 13px; color: rgba(233, 223, 210, 0.75); }
+.coupon button {
+  flex-shrink: 0; min-height: 44px; padding: 0 14px;
+  border: 1px solid var(--gold); border-radius: 12px;
+  background: transparent; color: var(--gold);
+  font: 700 14px/1 Inter, system-ui, sans-serif; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.coupon button.done { background: var(--gold); color: var(--night); }
+.coupon.light { border-color: var(--gold-deep); background: #FFF6E3; }
+.coupon.light small, .coupon.light .ok { color: var(--muted); }
+.coupon.light .code { color: var(--ink); }
+.coupon.light button { border-color: var(--gold-deep); color: var(--ink); }
+.coupon.light button.done { background: var(--gold); }
 
 /* ---------- Hero ---------- */
-.brand { text-align: center; padding: 16px 20px 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; color: var(--ink); }
-.brand em { color: var(--terra); }
+.brand { text-align: center; padding: 16px 20px 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 20px; color: var(--paper); background: var(--night); }
+.brand em { color: var(--gold); }
 
-.hero { padding: 22px 0 48px; }
+.hero { padding: 22px 0 48px; background: radial-gradient(120% 60% at 50% 0%, rgba(230, 184, 92, 0.16) 0%, rgba(230, 184, 92, 0) 60%), var(--night); }
+.hero .callout { background: var(--gold); color: var(--night); font-weight: 800; letter-spacing: 0.04em; }
+.hero .avatars img { border-color: var(--night); }
+.hero .vsl { box-shadow: 0 0 0 1px rgba(230, 184, 92, 0.35), 0 24px 60px -20px rgba(230, 184, 92, 0.35); }
+.hero .vsl-play { background: var(--gold); }
+.hero .vsl-play::before { border-color: transparent transparent transparent var(--night); }
 .hero-copy { text-align: center; }
 .callout {
   display: inline-block;
@@ -246,9 +297,17 @@ p + p { margin-top: 14px; }
 .extras .icon { width: 15px; height: 15px; color: var(--cta); }
 
 /* ---------- Oferta ---------- */
-.offer-sec { background: linear-gradient(180deg, var(--cream) 0%, #EFE4D4 100%); }
-.offer { position: relative; margin-top: 26px; padding: 30px 20px 22px; border-radius: 24px; background: var(--paper); border: 2px solid var(--cta); box-shadow: 0 30px 60px -34px rgba(43, 24, 16, 0.55); }
-.offer-tag { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); padding: 5px 14px; border-radius: 999px; background: var(--cta); color: #fff; font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
+.offer-sec { background: radial-gradient(110% 50% at 50% 30%, rgba(230, 184, 92, 0.14) 0%, rgba(230, 184, 92, 0) 65%), var(--night); }
+.offer { position: relative; margin-top: 26px; padding: 30px 20px 22px; border-radius: 24px; background: var(--paper); border: 2px solid var(--gold); box-shadow: 0 30px 70px -30px rgba(230, 184, 92, 0.45); }
+.offer-tag { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); padding: 5px 14px; border-radius: 999px; background: #000; color: var(--gold); border: 1px solid var(--gold); font-size: 12.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; }
+.offer-sec .guarantee { background: rgba(233, 223, 210, 0.06); border-color: rgba(233, 223, 210, 0.16); }
+.offer-sec > .wrap > .kicker { color: var(--gold); }
+.offer-sec > .wrap > h2 { color: var(--paper); }
+.offer-sec > .wrap > h2 em { color: var(--gold); }
+.offer-sec .guarantee { color: var(--dark-text); }
+.offer-sec .guarantee h3, .offer-sec .guarantee strong { color: var(--paper); }
+.offer-price .off { margin-left: 4px; font-size: 14px; vertical-align: 1px; }
+.offer-sec .seal { background: var(--gold); color: var(--night); }
 .offer h3 { font-size: 26px; line-height: 1.12; text-align: center; margin-bottom: 18px; }
 .offer .checks { margin: 0 0 22px; gap: 11px; }
 .offer .checks li { font-size: 16.5px; }
@@ -289,9 +348,10 @@ footer p + p { margin-top: 4px; }
 .sticky {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
   padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
-  background: rgba(251, 248, 243, 0.97);
+  background: rgba(18, 12, 9, 0.96);
+  color: var(--dark-text);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-  border-top: 1px solid var(--line);
+  border-top: 1px solid rgba(230, 184, 92, 0.4);
   box-shadow: 0 -10px 30px -18px rgba(43, 24, 16, 0.45);
   transform: translateY(110%);
   visibility: hidden;
@@ -300,9 +360,10 @@ footer p + p { margin-top: 4px; }
 .sticky.on { transform: none; visibility: visible; transition: transform .3s ease; }
 .sticky-in { max-width: 600px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .sticky-price { line-height: 1.2; }
-.sticky-price s { font-size: 13px; color: var(--muted); }
-.sticky-price strong { font-size: 20px; font-weight: 750; }
-.sticky-price small { display: block; font-size: 12.5px; color: var(--muted); }
+.sticky-price s { font-size: 13px; color: rgba(233, 223, 210, 0.6); }
+.sticky-price strong { font-size: 20px; font-weight: 750; color: var(--gold); }
+.sticky-price small { display: block; font-size: 12.5px; color: rgba(233, 223, 210, 0.75); }
+.sticky-price small b { color: var(--paper); letter-spacing: 0.04em; }
 .sticky .btn { width: auto; min-height: 54px; padding: 12px 22px; font-size: 16.5px; border-radius: 14px; }
 
 /* ---------- Desktop (minoria) ---------- */
@@ -345,13 +406,14 @@ footer p + p { margin-top: 4px; }
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="currentColor"/></symbol>
 </svg>
 
+<div class="bf-bar"><b>BLACK FRIDAY</b> · 44% OFF com o cupom <code>BLACKDANI</code></div>
 <div class="brand">Danielle <em>Palmeira</em></div>
 
 <!-- 1. HERO -->
-<section class="hero">
+<section class="hero dark">
   <div class="wrap">
     <div class="hero-copy">
-      <span class="callout">Pra você que cansou de depender dos outros</span>
+      <span class="callout">Black Friday da Dani · 44% OFF</span>
       <h1>Tenha o seu próprio dinheiro, <em>feito com as suas mãos.</em></h1>
       <p class="sub">Aprenda design de sobrancelhas do zero, pelo celular, e comece a atender em casa em até 30 dias. <strong>Mesmo que você nunca tenha segurado uma pinça.</strong></p>
       <div class="proof">
@@ -374,8 +436,12 @@ footer p + p { margin-top: 4px; }
     </div>
 
     <div class="buy">
-      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc">Quero começar agora <svg class="icon"><use href="#i-arrow"/></svg></a>
-      <p class="price-line"><span>De <s>R$ 297</s> por</span> <strong>R$ 89,90</strong> <span>ou em até 12x</span></p>
+      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero começar agora <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <p class="price-line"><span>De <s>R$ 89,90</s> por</span> <strong>R$ 49,90</strong> <span>ou em até 12x</span></p>
+      <div class="coupon">
+        <div><small>Cupom Black Friday</small><span class="code">BLACKDANI</span><span class="ok">Já vai aplicado no checkout</span></div>
+        <button type="button" data-copy="BLACKDANI">Copiar</button>
+      </div>
       <ul class="trust">
         <li><svg class="icon"><use href="#i-lock"/></svg>Compra segura</li>
         <li><svg class="icon"><use href="#i-bolt"/></svg>Acesso imediato</li>
@@ -413,8 +479,8 @@ footer p + p { margin-top: 4px; }
     <p class="note">Mensagens reais de alunas da Dani. Os números de telefone foram cobertos para proteger a privacidade delas.</p>
 
     <div class="cta-block">
-      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc">Quero ser a próxima <svg class="icon"><use href="#i-arrow"/></svg></a>
-      <p class="price-line"><strong>R$ 89,90</strong> <span>· 7 dias de garantia</span></p>
+      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero ser a próxima <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <p class="price-line"><span>Black Friday:</span> <s>R$ 89,90</s> <strong>R$ 49,90</strong> <span>· cupom BLACKDANI</span></p>
     </div>
   </div>
 </section>
@@ -497,9 +563,9 @@ footer p + p { margin-top: 4px; }
     <div class="math">
       <h3>Agora faz a conta <em>comigo:</em></h3>
       <div class="math-row" aria-hidden="true">
-        <span class="coin">R$ 30</span>+<span class="coin">R$ 30</span>+<span class="coin">R$ 30</span>=<span class="coin paid">Curso pago</span>
+        <span class="coin">R$ 30</span>+<span class="coin">R$ 30</span>=<span class="coin paid">Curso pago</span>
       </div>
-      <p>Um design de sobrancelha custa a partir de R$ 30 na maioria das cidades. <strong>Com 3 clientes, o curso já se pagou.</strong> Da quarta em diante, o dinheiro é todo seu.</p>
+      <p>Um design de sobrancelha custa a partir de R$ 30 na maioria das cidades. Com o preço de Black Friday, <strong>2 clientes já pagam o curso.</strong> Da terceira em diante, o dinheiro é todo seu.</p>
     </div>
   </div>
 </section>
@@ -530,11 +596,11 @@ footer p + p { margin-top: 4px; }
 <!-- 7. OFERTA -->
 <section class="offer-sec" id="oferta">
   <div class="wrap">
-    <span class="kicker">Seu acesso</span>
+    <span class="kicker">Oferta de Black Friday</span>
     <h2>Comece hoje. <em>Atenda sua primeira cliente em até 30 dias.</em></h2>
 
     <div class="offer">
-      <span class="offer-tag">Método Fundação</span>
+      <span class="offer-tag">Black Friday · Método Fundação</span>
       <h3>Curso de Design de Sobrancelhas para Iniciantes</h3>
       <ul class="checks">
         <li><span class="tick"><svg class="icon"><use href="#i-check"/></svg></span><span>5 módulos: do zero à primeira cliente</span></li>
@@ -546,13 +612,17 @@ footer p + p { margin-top: 4px; }
       </ul>
 
       <div class="offer-price">
-        <div class="from">De <s>R$ 297</s> por apenas</div>
-        <div class="big"><small>R$</small>89,90</div>
+        <div class="from">De <s>R$ 89,90</s> por apenas <span class="off">-44%</span></div>
+        <div class="big"><small>R$</small>49,90</div>
         <div class="inst">à vista ou em até 12x no cartão</div>
-        <span class="day">Menos de R$ 3 por dia no primeiro mês</span>
+        <span class="day">Menos de R$ 1,70 por dia no primeiro mês</span>
+        <div class="coupon light">
+          <div><small>Seu cupom</small><span class="code">BLACKDANI</span><span class="ok">Já vai aplicado ao clicar no botão</span></div>
+          <button type="button" data-copy="BLACKDANI">Copiar</button>
+        </div>
       </div>
 
-      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc">Quero meu acesso agora <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero meu acesso agora <svg class="icon"><use href="#i-arrow"/></svg></a>
       <ul class="trust">
         <li><svg class="icon"><use href="#i-lock"/></svg>Pagamento seguro Kiwify</li>
         <li><svg class="icon"><use href="#i-bolt"/></svg>Acesso no seu e-mail</li>
@@ -605,7 +675,7 @@ footer p + p { margin-top: 4px; }
       </details>
       <details>
         <summary>Quanto custa e como recebo o acesso?</summary>
-        <p>R$ 89,90 à vista ou em até 12x no cartão, pagamento único (não é mensalidade). Assim que o pagamento é aprovado, o acesso chega no seu e-mail.</p>
+        <p>Na Black Friday, de R$ 89,90 por <strong>R$ 49,90</strong> com o cupom BLACKDANI (ele já vai aplicado quando você clica nos botões desta página). À vista ou em até 12x no cartão, pagamento único (não é mensalidade). Assim que o pagamento é aprovado, o acesso chega no seu e-mail.</p>
       </details>
     </div>
   </div>
@@ -615,9 +685,9 @@ footer p + p { margin-top: 4px; }
 <section class="dark final" id="final">
   <div class="wrap">
     <h2>Daqui a 30 dias você pode estar atendendo sua primeira cliente. <em>Ou ainda pensando nisso.</em></h2>
-    <p class="lead">A Dani começou com medo, sem experiência e sem dinheiro sobrando. Você começa hoje, com o passo a passo dela e 7 dias de garantia pra decidir sem risco.</p>
-    <a class="btn" href="https://pay.kiwify.com.br/v49HRCc">Quero começar agora <svg class="icon"><use href="#i-arrow"/></svg></a>
-    <p class="price-line"><span>De <s>R$ 297</s> por</span> <strong>R$ 89,90</strong> <span>ou em até 12x</span></p>
+    <p class="lead">A Dani começou com medo, sem experiência e sem dinheiro sobrando. Você começa hoje, com o passo a passo dela, o menor preço que o curso já teve e 7 dias de garantia pra decidir sem risco.</p>
+    <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero começar agora <svg class="icon"><use href="#i-arrow"/></svg></a>
+    <p class="price-line"><span>De <s>R$ 89,90</s> por</span> <strong>R$ 49,90</strong> <span>com o cupom BLACKDANI</span></p>
     <ul class="trust">
       <li><svg class="icon"><use href="#i-lock"/></svg>Compra segura</li>
       <li><svg class="icon"><use href="#i-bolt"/></svg>Acesso imediato</li>
@@ -636,8 +706,8 @@ footer p + p { margin-top: 4px; }
 
 <div class="sticky" id="sticky">
   <div class="sticky-in">
-    <div class="sticky-price"><s>R$ 297</s> <strong>R$ 89,90</strong><small>7 dias de garantia</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/v49HRCc">Quero começar <svg class="icon"><use href="#i-arrow"/></svg></a>
+    <div class="sticky-price"><s>R$ 89,90</s> <strong>R$ 49,90</strong><small>Cupom <b>BLACKDANI</b> aplicado</small></div>
+    <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero começar <svg class="icon"><use href="#i-arrow"/></svg></a>
   </div>
 </div>
 
@@ -674,6 +744,16 @@ footer p + p { margin-top: 4px; }
     lastFire = now;
     track('track', 'InitiateCheckout');
   }, true);
+
+  // Botões "Copiar" do cupom
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var code = b.getAttribute('data-copy');
+      function done() { b.textContent = 'Copiado!'; b.classList.add('done'); setTimeout(function () { b.textContent = 'Copiar'; b.classList.remove('done'); }, 2000); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(done, done);
+      else done();
+    });
+  });
 
   // VSL: só baixa o vídeo quando a pessoa aperta o play
   var vsl = document.getElementById('vsl');
