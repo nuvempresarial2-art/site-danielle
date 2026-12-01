@@ -436,7 +436,7 @@ footer p + p { margin-top: 4px; }
     </div>
 
     <div class="buy">
-      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero começar agora <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a class="btn" href="https://pay.hotmart.com/O92849902P?off=maul23d9&amp;offDiscount=BLACKDANI&amp;bid=1796154330415">Quero começar agora <svg class="icon"><use href="#i-arrow"/></svg></a>
       <p class="price-line"><span>De <s>R$ 89,90</s> por</span> <strong>R$ 49,90</strong> <span>ou em até 12x</span></p>
       <div class="coupon">
         <div><small>Cupom Black Friday</small><span class="code">BLACKDANI</span><span class="ok">Já vai aplicado no checkout</span></div>
@@ -479,7 +479,7 @@ footer p + p { margin-top: 4px; }
     <p class="note">Mensagens reais de alunas da Dani. Os números de telefone foram cobertos para proteger a privacidade delas.</p>
 
     <div class="cta-block">
-      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero ser a próxima <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a class="btn" href="https://pay.hotmart.com/O92849902P?off=maul23d9&amp;offDiscount=BLACKDANI&amp;bid=1796154330415">Quero ser a próxima <svg class="icon"><use href="#i-arrow"/></svg></a>
       <p class="price-line"><span>Black Friday:</span> <s>R$ 89,90</s> <strong>R$ 49,90</strong> <span>· cupom BLACKDANI</span></p>
     </div>
   </div>
@@ -622,9 +622,9 @@ footer p + p { margin-top: 4px; }
         </div>
       </div>
 
-      <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero meu acesso agora <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a class="btn" href="https://pay.hotmart.com/O92849902P?off=maul23d9&amp;offDiscount=BLACKDANI&amp;bid=1796154330415">Quero meu acesso agora <svg class="icon"><use href="#i-arrow"/></svg></a>
       <ul class="trust">
-        <li><svg class="icon"><use href="#i-lock"/></svg>Pagamento seguro Kiwify</li>
+        <li><svg class="icon"><use href="#i-lock"/></svg>Pagamento seguro Hotmart</li>
         <li><svg class="icon"><use href="#i-bolt"/></svg>Acesso no seu e-mail</li>
       </ul>
     </div>
@@ -651,7 +651,7 @@ footer p + p { margin-top: 4px; }
       </details>
       <details>
         <summary>Consigo assistir pelo celular?</summary>
-        <p>Sim. O curso é 100% online, pela área de alunos da Kiwify. Você assiste pelo celular, tablet ou computador, na hora que der.</p>
+        <p>Sim. O curso é 100% online, pela área de alunos da Hotmart. Você assiste pelo celular, tablet ou computador, na hora que der.</p>
       </details>
       <details>
         <summary>Trabalho o dia todo. Vou ter tempo?</summary>
@@ -686,7 +686,7 @@ footer p + p { margin-top: 4px; }
   <div class="wrap">
     <h2>Daqui a 30 dias você pode estar atendendo sua primeira cliente. <em>Ou ainda pensando nisso.</em></h2>
     <p class="lead">A Dani começou com medo, sem experiência e sem dinheiro sobrando. Você começa hoje, com o passo a passo dela, o menor preço que o curso já teve e 7 dias de garantia pra decidir sem risco.</p>
-    <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero começar agora <svg class="icon"><use href="#i-arrow"/></svg></a>
+    <a class="btn" href="https://pay.hotmart.com/O92849902P?off=maul23d9&amp;offDiscount=BLACKDANI&amp;bid=1796154330415">Quero começar agora <svg class="icon"><use href="#i-arrow"/></svg></a>
     <p class="price-line"><span>De <s>R$ 89,90</s> por</span> <strong>R$ 49,90</strong> <span>com o cupom BLACKDANI</span></p>
     <ul class="trust">
       <li><svg class="icon"><use href="#i-lock"/></svg>Compra segura</li>
@@ -707,7 +707,7 @@ footer p + p { margin-top: 4px; }
 <div class="sticky" id="sticky">
   <div class="sticky-in">
     <div class="sticky-price"><s>R$ 89,90</s> <strong>R$ 49,90</strong><small>Cupom <b>BLACKDANI</b> aplicado</small></div>
-    <a class="btn" href="https://pay.kiwify.com.br/v49HRCc?coupon=BLACKDANI">Quero começar <svg class="icon"><use href="#i-arrow"/></svg></a>
+    <a class="btn" href="https://pay.hotmart.com/O92849902P?off=maul23d9&amp;offDiscount=BLACKDANI&amp;bid=1796154330415">Quero começar <svg class="icon"><use href="#i-arrow"/></svg></a>
   </div>
 </div>
 
@@ -715,14 +715,14 @@ footer p + p { margin-top: 4px; }
 
 <script>
 (function () {
-  var KIWIFY_RE = /kiwify\.(com|app|com\.br)/i;
-  var links = document.querySelectorAll('a[href*="kiwify"]');
+  var CHECKOUT_RE = /pay\.hotmart\.com/i;
+  var links = document.querySelectorAll('a[href*="pay.hotmart.com"]');
 
   function track(kind, name) {
     if (typeof window.fbq === 'function') window.fbq(kind, name);
   }
 
-  // Repassa UTMs/fbclid do anúncio para o checkout (atribuição na Kiwify)
+  // Repassa UTMs/fbclid do anúncio para o checkout (atribuição na Hotmart)
   try {
     var params = new URLSearchParams(location.search);
     if (location.search.length > 1) {
@@ -734,11 +734,11 @@ footer p + p { margin-top: 4px; }
     }
   } catch (_) {}
 
-  // InitiateCheckout em qualquer clique que leve à Kiwify (debounce contra disparo duplo)
+  // InitiateCheckout em qualquer clique que leve à Hotmart (debounce contra disparo duplo)
   var lastFire = 0;
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
-    if (!a || !KIWIFY_RE.test(a.href)) return;
+    if (!a || !CHECKOUT_RE.test(a.href)) return;
     var now = Date.now();
     if (now - lastFire < 800) return;
     lastFire = now;
